@@ -1,0 +1,7 @@
+{
+  "DLFM": {
+    "launcher": "Show the \"Due Lumi File Manager\" button",
+    "launchHint": "Drag the button to move it. Double right-click to reset its position.",
+    "open": "Open File Manager"
+  }
+}

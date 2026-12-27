@@ -1,0 +1,94 @@
+#dlfile-launch{position:fixed;z-index:90;width:57px;height:53px;display:grid;place-items:center;touch-action:none;cursor:grab;background:#201e27;border:1px solid #aa956d;border-radius:13px;box-shadow:0 4px 14px #0008;padding:3px}
+#dlfile-launch:hover{background:#393242;border-color:#ecd29d}
+#dlfile-launch .dlmark{width:44px;height:44px;object-fit:contain;pointer-events:none;border:0}
+#dlfile-launch i{position:absolute;bottom:-4px;right:-4px;color:#ffd69a;background:#292633;padding:4px;font-size:12px;border:1px solid #8e7757;border-radius:50%;pointer-events:none}
+#due-lumi-file-manager:not(.minimized){max-width:98vw;max-height:96vh;min-width:min(720px,95vw);min-height:min(480px,91vh);border:1px solid #766779;border-radius:12px;overflow:hidden}
+#due-lumi-file-manager .window-content{padding:0;overflow:hidden;background:#1f1e26;display:flex;flex-direction:column}
+.dlfm{--gold:#ffda99;--muted:#bbb6c7;--line:#423e4d;--teal:#9dded6;background:#1e1d25;color:#f5f2ee;display:flex;flex:1;min-width:0;min-height:0;flex-direction:column;font:13px/1.35 system-ui,sans-serif;container-type:inline-size}
+.dlfm *{box-sizing:border-box}
+.dlfm :is(.dlbar,.dlbrand,.dlops,.dltools,.dlattrs,.dlfoot,.dlpages,.dlcrumb,.dltrail){display:flex;align-items:center;gap:7px;min-width:0}
+.dlfm .dlbar{padding:9px 14px;background:linear-gradient(100deg,#35303f,#292731);border-bottom:1px solid var(--line)}
+.dlfm .dlbrand{flex:1;font-size:16px;letter-spacing:.15px}
+.dlfm .dlbrand b{color:var(--gold)}
+.dlfm img{border:0;box-shadow:none}
+.dlfm .dlmark{width:38px;height:38px;object-fit:contain}
+.dlfm :is(button,input,select){margin:0;font:inherit;line-height:1.25;color:#faf8ff;box-shadow:none;text-shadow:none;border:1px solid #514b5d;border-radius:7px;background:#302d3a;min-width:0;width:auto;height:32px;padding:5px 8px;flex:none}
+.dlfm button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;max-width:100%}
+.dlfm button span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-width:0}
+.dlfm button i{margin:0;pointer-events:none}
+.dlfm button.square{width:32px}
+.dlfm select{appearance:auto;color-scheme:dark;padding-right:3px}
+.dlfm select option{background:#272631;color:#fff}
+.dlfm input{background:#191920;user-select:text}
+.dlfm input::placeholder{color:var(--muted)}
+.dlfm button:not(:disabled):hover{background:#433c4d;border-color:#ac9ab7;color:white}
+.dlfm button:disabled{opacity:.42;cursor:default}
+.dlfm button.on{background:#294449;border-color:#609999;color:var(--teal)}
+.dlfm :is(button,input,select):focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.dlfm .dllayout{display:grid;grid-template-columns:175px minmax(0,1fr) 252px;min-height:0;flex:1}
+.dlfm :is(.dlside,.dldetail){padding:12px;overflow:auto;background:#26242f;border-right:1px solid var(--line);min-width:0}
+.dlfm .dlside button{width:100%;justify-content:flex-start;background:transparent;border-color:transparent;text-align:left;margin-bottom:3px}
+.dlfm .dlside i{color:var(--gold);width:16px}
+.dlfm h4{font:700 11px/1.4 system-ui,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--muted);margin:14px 0 7px;border:0;text-shadow:none}
+.dlfm h4:first-child{margin-top:3px}
+.dlfm .dlcenter{display:flex;flex-direction:column;padding:12px;gap:9px;min-height:0;min-width:0}
+.dlfm .dltrail{flex:1;overflow:auto;scrollbar-width:thin}
+.dlfm .dltrail button{background:transparent;color:var(--gold);border:0;padding:4px;max-width:160px}
+.dlfm .dltrail i{font-size:10px;color:#988d9f}
+.dlfm .dltools input{flex:1}
+.dlfm .dlops{flex-wrap:wrap;font-size:12px}
+.dlfm .dlops button{height:28px}
+.dlfm small,.dlfm .dlpages,.dlfm .dlfoot{color:var(--muted);font-size:12px}
+.dlfm .dlgrid{flex:1;display:grid;align-content:start;grid-template-columns:repeat(auto-fill,minmax(115px,1fr));min-height:0;gap:9px;overflow:auto;padding-right:3px}
+.dlfm .dlcard{position:relative;display:flex;flex-direction:column;padding:5px 5px 8px;gap:6px;min-height:0;height:119px;background:#2c2936;border:1px solid #413d4c;overflow:hidden}
+.dlfm .dlcard.on{border-color:var(--teal);background:#294449}
+.dlfm .dlname{font-size:12px;display:block;width:100%;padding:0 3px}
+.dlfm .dlthumb,.dlfm .dlstage{display:grid;place-items:center;position:relative;width:100%;overflow:hidden;border-radius:5px;background:#181820}
+.dlfm .dlthumb{flex:1;color:#92cfc7;font-size:25px}
+.dlfm .dlcard.folder .dlthumb{color:var(--gold);background:#302c33}
+.dlfm .dlcard.audio .dlthumb{color:#c3a9e3}
+.dlfm .dlthumb :is(img,video){position:absolute;inset:0;width:100%;height:100%;object-fit:contain;pointer-events:none;background:#181820}
+.dlfm .dlext{position:absolute;top:10px;left:9px;border-radius:4px;padding:2px 4px;font:700 10px system-ui;color:#efeff7;background:#1b1925df}
+.dlfm .dlcard>.fa-star{position:absolute;top:11px;right:9px;color:var(--gold);filter:drop-shadow(0 1px 3px black)}
+.dlfm .dlgrid.rows{grid-template-columns:1fr;gap:3px}
+.dlfm .rows .dlcard{height:44px;flex-direction:row;text-align:left;padding:4px}
+.dlfm .rows .dlthumb{flex:0 0 52px;height:100%;font-size:16px}
+.dlfm .rows .dlext,.dlfm .rows .dlcard>.fa-star{position:static}
+.dlfm .dlpages span:first-child{margin-right:auto}
+.dlfm .dldetail{border-left:1px solid var(--line);border-right:0;display:flex;flex-direction:column;gap:8px}
+.dlfm .dldetail>*{flex:none}
+.dlfm .dldetail>.fa-photo-film{font-size:38px;align-self:center;color:#776c85;margin-top:45px}
+.dlfm .dldetail p,.dlfm .dlempty{text-align:center;color:var(--muted);margin:10px 0;grid-column:1/-1}
+.dlfm .dlstage{padding:3px;height:180px;background-color:#181820;background-image:repeating-conic-gradient(#ffffff09 0 25%,transparent 0 50%);background-size:20px 20px}
+.dlfm .dlstage.light{background-color:#d6d3db}
+.dlfm .dlstage :is(img,video,audio){object-fit:contain;max-height:174px;width:100%;min-width:0}
+.dlfm .dlattrs{gap:4px;flex-wrap:wrap}
+.dlfm .dlattrs small{margin-right:auto}
+.dlfm .dlfilename{overflow-wrap:anywhere;user-select:text}
+.dlfm .dlfoot{padding:9px 14px;border-top:1px solid var(--line);background:#201f28;justify-content:space-between}
+.dlfm .dlstatus{overflow-wrap:anywhere}
+.dlfm .dlyoutube{color:var(--gold);text-decoration:none;font-weight:600;flex-shrink:0}
+.dlfm .dlyoutube i{color:#f38280;margin-right:6px}
+@container(max-width:930px){.dlfm .dllayout{grid-template-columns:140px minmax(0,1fr) 209px}.dlfm .dlcrumb,.dlfm .dltools{flex-wrap:wrap}.dlfm .dltools input{min-width:80px}.dlfm .dlcenter,.dlfm .dldetail,.dlfm .dlside{padding:7px}.dlfm .dlgrid{grid-template-columns:repeat(auto-fill,minmax(96px,1fr))}}
+@container(max-width:700px){.dlfm .dllayout{grid-template-columns:110px minmax(185px,1fr) 165px;overflow-x:auto}.dlfm .dlbrand span{display:none}.dlfm .dlfoot{flex-wrap:wrap}.dlfm .dlpages{flex-wrap:wrap}.dlfm .dltools select{max-width:98px}}
+
+.dlfm [draggable=true]{cursor:grab;user-select:none;-webkit-user-drag:element}
+.dlfm [draggable=true]:active{cursor:grabbing}
+.dlfm .dlstage[draggable=true] img{pointer-events:none}
+.dlfm .dldrag{color:var(--gold);font-size:12px;padding:7px;border:1px dashed #aa956d;border-radius:5px;text-align:center}
+.dlfm .dlbar select.dlvisibility{width:auto;min-width:120px;max-width:160px}
+.dlfm .dlbar{flex-wrap:wrap}
+dialog.dlfile-panel{position:fixed;inset:0;margin:auto;width:min(535px,92vw);max-height:80vh;overflow:auto;overflow-wrap:anywhere;border:1px solid #aa956d;border-radius:12px;padding:20px;color:#eee;background:#211f29;font-size:14px;line-height:1.45}
+.dlfile-panel::backdrop{background:#0007}
+.dlfile-panel :is(h3,strong){color:#ffda99}
+.dlfile-panel :is(button,input:not([type=checkbox])){display:block;color:white;background:#34303f;border:1px solid #726777;width:100%;margin:7px 0;padding:5px;height:auto}
+.dlfile-panel button:hover{border-color:#ffda99}
+.dlfile-panel label{display:flex;align-items:center;gap:8px;margin:12px 0}
+.dlfile-panel article{padding:10px 0;border-top:1px solid #534e64}
+.dlfile-panel small{display:block;color:#9dded6}
+
+.dlfm :is(.dlside,.dlops,.dlcrumb,.dldetail) button:not(.square){height:auto;min-height:32px}
+.dlfm :is(.dlside,.dlops,.dlcrumb,.dldetail) button:not(.square) span{white-space:normal;overflow-wrap:anywhere}
+.dlfm .dlcrumb{flex-wrap:wrap}
+.dlfm .dltools{flex-wrap:wrap}
+.dlfm .dltools input{min-width:min(100%,125px)}

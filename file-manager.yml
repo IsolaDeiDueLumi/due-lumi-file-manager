@@ -1,0 +1,84 @@
+name: File Manager - Check and package
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  preview:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Validate layout and build private preview
+        shell: python
+        run: |
+          import hashlib, json, os, re, subprocess, zipfile
+          from pathlib import Path
+          mid = "due-lumi-file-manager"
+          repo = "IsolaDeiDueLumi/" + mid
+          if os.environ["GITHUB_REPOSITORY"].lower() != repo.lower():
+              raise SystemExit("Check repository owner and ID")
+          files = set("""LICENSE README.md README.en.md module.json assets/due-lumi-logo.png
+              lang/en.json lang/it.json scripts/catalog.js scripts/changes.js scripts/data.js
+              scripts/main.js scripts/tile.js scripts/words.js styles/main.css""".split())
+          tracked = set(subprocess.check_output(["git","ls-files","-z"]).decode().split(chr(0))) - {""}
+          allowed = files | {".github/workflows/file-manager.yml", "manifests/module.json", ".gitignore", "CHANGELOG.md", "SECURITY.md"}
+          if files - tracked or tracked - allowed:
+              raise SystemExit(f"Missing: {sorted(files-tracked)}. Unexpected: {sorted(tracked-allowed)}")
+          for path in sorted(tracked):
+              p = Path(path)
+              if p.is_symlink() or not p.is_file():
+                  raise SystemExit(path)
+              if path.endswith(".js"):
+                  subprocess.run(["node","--input-type=module","--check"],input=p.read_bytes(),check=True)
+              if path.endswith(".json"):
+                  json.loads(p.read_bytes())
+          data = json.loads(Path("module.json").read_bytes())
+          v = data["version"]
+          if data["id"] != mid or not re.fullmatch(r"[0-9]+\.[0-9]+\.[0-9]+(?:-(?:alpha|beta|rc)\.[0-9]+)?", v):
+              raise SystemExit("Check ID and version")
+          for path in data["esmodules"] + data["styles"] + [lang["path"] for lang in data["languages"]]:
+              if path not in files: raise SystemExit(path)
+          url = "https://github.com/" + repo
+          data.update(url=url, manifest=f"https://raw.githubusercontent.com/{repo}/main/manifests/module.json",
+                      download=f"{url}/releases/download/v{v}/{mid}.zip")
+          out = Path("dist")
+          out.mkdir()
+          raw = (json.dumps(data, ensure_ascii=False, indent=2) + "\n").encode()
+          (out / "module.json").write_bytes(raw)
+          archive = out / (mid + ".zip")
+          with zipfile.ZipFile(archive,"x",zipfile.ZIP_DEFLATED) as z:
+              for path in sorted(files):
+                  z.writestr(path, raw if path == "module.json" else Path(path).read_bytes())
+          with zipfile.ZipFile(archive) as z:
+              if z.testzip() or z.read("module.json") != raw or set(z.namelist()) != files:
+                  raise SystemExit("Archive check failed")
+          (out / "SHA256SUMS.txt").write_text("".join(f"{hashlib.sha256(p.read_bytes()).hexdigest()}  {p.name}\n" for p in (archive,out/"module.json")))
+          print("PREVIEW ONLY",mid,v)
+      - name: Lint JavaScript
+        run: |
+          npm install --prefix "$RUNNER_TEMP/lint" --ignore-scripts --no-audit --no-fund eslint@10.17.0
+          "$RUNNER_TEMP/lint/node_modules/.bin/eslint" --no-config-lookup --no-inline-config \
+            --rule 'no-eval:error' --rule 'no-implied-eval:error' --rule 'no-new-func:error' \
+            --rule 'no-script-url:error' --rule 'no-proto:error' --rule 'no-unsafe-finally:error' \
+            --rule 'no-unreachable:error' --rule 'no-dupe-keys:error' --rule 'no-unsafe-optional-chaining:error' 'scripts/*.js'
+      - name: Scan source and preview
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y clamav clamav-freshclam
+          sudo systemctl stop clamav-freshclam
+          sudo freshclam
+          clamscan --recursive --infected scripts styles lang assets LICENSE README.md README.en.md module.json dist
+          cd dist
+          sha256sum -c SHA256SUMS.txt
+      - uses: actions/upload-artifact@v7
+        with:
+          name: file-manager-preview
+          path: dist/
+          if-no-files-found: error
+          retention-days: 7
