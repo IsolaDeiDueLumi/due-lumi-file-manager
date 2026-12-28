@@ -1,0 +1,37 @@
+{
+  "id": "due-lumi-file-manager",
+  "title": "Due Lumi – File Manager",
+  "description": "Libreria multimediale per GM · Media library for GMs. IT / EN. Foundry V14.",
+  "version": "0.1.0-alpha.7",
+  "compatibility": {
+    "minimum": "14",
+    "maximum": "14"
+  },
+  "authors": [
+    {
+      "name": "V. Isola dei due Lumi",
+      "url": "https://www.youtube.com/@IsolaDeiDueLumi"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/main.css"
+  ],
+  "languages": [
+    {
+      "lang": "it",
+      "name": "Italiano",
+      "path": "lang/it.json"
+    },
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    }
+  ],
+  "url": "https://github.com/IsolaDeiDueLumi/due-lumi-file-manager",
+  "manifest": "https://raw.githubusercontent.com/IsolaDeiDueLumi/due-lumi-file-manager/main/manifests/module.json",
+  "download": "https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/releases/download/v0.1.0-alpha.7/due-lumi-file-manager.zip"
+}
