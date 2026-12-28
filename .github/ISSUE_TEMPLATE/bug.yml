@@ -1,0 +1,35 @@
+name: "Segnala un problema / Report a bug"
+description: "Qualcosa non funziona come previsto? / Something isn't working as expected?"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Puoi scrivere in italiano o in inglese. La segnalazione è pubblica. Oscura dati personali, indirizzi del server e chiavi di accesso.
+
+        Write in Italian or English. Reports are public. Redact personal details, server addresses and access keys.
+  - type: input
+    id: versions
+    attributes:
+      label: "Versioni di File Manager e Foundry VTT / File Manager and Foundry VTT versions"
+      placeholder: "File Manager … · Foundry VTT …"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Come si riproduce il problema? / Steps to reproduce"
+      description: "Da dove sei partito e cosa hai fatto? / Where did you start and what did you do?"
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: "Risultato atteso ed effettivo / Expected and actual results"
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: "Altri dettagli / Additional details"
+      description: "Ambiente locale o server, browser, messaggi di errore o immagini utili. / Local or hosted setup, browser, errors or screenshots."

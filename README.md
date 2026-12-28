@@ -1,5 +1,7 @@
 # Due Lumi · File Manager
 
+[![Versione pubblicata](https://img.shields.io/github/v/release/IsolaDeiDueLumi/due-lumi-file-manager?include_prereleases&label=File%20Manager)](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/releases) [![Controlli automatici](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/actions/workflows/file-manager.yml/badge.svg?branch=main)](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/actions/workflows/file-manager.yml)
+
 [English](README.en.md) · Versione 0.1.0-beta.1 · Foundry VTT 14
 
 Ambiente di test per le funzioni di base di questa beta — Foundry VTT 14.371 in locale e su server. Nessun sistema di gioco specifico o modulo aggiuntivo richiesto.
@@ -60,6 +62,8 @@ L’idea di partenza e le scelte creative sono mie. Per la parte tecnica mi facc
 Quello che funziona al mio tavolo può aver bisogno di qualche modifica al tuo. I moduli e i sistemi Due Lumi resteranno sempre gratuiti. Per l’uso e la personalizzazione valgono le condizioni della licenza del singolo progetto.
 
 ## Hai trovato un problema o hai un’idea?
+
+[Segnala un problema](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/issues/new?template=bug.yml) · [Proponi una funzione](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/issues/new?template=feature.yml) · [Domande e confronto con la community](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/discussions)
 
 Per una risposta diretta, il modo più veloce per raggiungermi è **[Telegram](https://t.me/+PNCVpO1432plMWZk)**. Puoi scrivermi anche su [Discord](https://discord.gg/5SyudF9qG7) o [Instagram](https://www.instagram.com/isola_dei_due_lumi/), sui canali dell’Isola dei Due Lumi.
 

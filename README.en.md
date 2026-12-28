@@ -1,5 +1,7 @@
 # Due Lumi · File Manager
 
+[![Published version](https://img.shields.io/github/v/release/IsolaDeiDueLumi/due-lumi-file-manager?include_prereleases&label=File%20Manager)](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/releases) [![Automated checks](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/actions/workflows/file-manager.yml/badge.svg?branch=main)](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/actions/workflows/file-manager.yml)
+
 [Italiano](README.md) · Version 0.1.0-beta.1 · Foundry VTT 14
 
 Test environment for the core features of this beta — Foundry VTT 14.371, locally and on a server. No specific game system or additional modules required.
@@ -60,6 +62,8 @@ The original ideas and creative decisions are mine. I use AI to help with the te
 What works at my table might need a few tweaks at yours. Due Lumi modules and game systems will always be free of charge. Each project’s licence governs how you can use and customise it.
 
 ## Found a bug or have an idea?
+
+[Report a bug](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/issues/new?template=bug.yml) · [Suggest a feature](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/issues/new?template=feature.yml) · [Community questions and feedback](https://github.com/IsolaDeiDueLumi/due-lumi-file-manager/discussions)
 
 **[Telegram](https://t.me/+PNCVpO1432plMWZk)** is the quickest way to reach me directly. You can also get in touch through Isola dei Due Lumi on [Discord](https://discord.gg/5SyudF9qG7) or [Instagram](https://www.instagram.com/isola_dei_due_lumi/).
 

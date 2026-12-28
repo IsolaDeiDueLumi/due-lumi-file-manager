@@ -28,6 +28,7 @@ jobs:
               scripts/main.js scripts/tile.js scripts/words.js styles/main.css""".split())
           tracked = set(subprocess.check_output(["git","ls-files","-z"]).decode().split(chr(0))) - {""}
           allowed = files | {".github/workflows/file-manager.yml", "manifests/module.json", ".gitignore", "CHANGELOG.md", "SECURITY.md"}
+          allowed.update({".github/ISSUE_TEMPLATE/bug.yml", ".github/ISSUE_TEMPLATE/feature.yml"})
           if files - tracked or tracked - allowed:
               raise SystemExit(f"Missing: {sorted(files-tracked)}. Unexpected: {sorted(tracked-allowed)}")
           for path in sorted(tracked):

@@ -1,0 +1,27 @@
+name: "Proponi una funzione / Suggest a feature"
+description: "Come miglioreresti File Manager? / How would you improve File Manager?"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Scrivi in italiano o in inglese. La proposta è pubblica. Evita dati privati.
+
+        Write in Italian or English. Suggestions are public. Leave out private information.
+  - type: textarea
+    id: situation
+    attributes:
+      label: "Quando ti sarebbe stata utile? / When would this have helped?"
+      description: "Racconta un esempio di preparazione o di gioco. / Share an example from prep or play."
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: "Cosa vorresti poter fare? / What would you like to do?"
+    validations:
+      required: true
+  - type: textarea
+    id: today
+    attributes:
+      label: "Come fai oggi? / How do you handle it today?"
