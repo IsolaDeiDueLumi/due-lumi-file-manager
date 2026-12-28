@@ -8,7 +8,11 @@ Ambiente di test per le funzioni di base di questa beta — Foundry VTT 14.371 i
 
 **Sviluppato e ideato da V. Isola dei due Lumi.**
 
-Mi ricordo benissimo com’era fatta quella fiammella. Il nome del file e la cartella in cui l’ho messa, un po’ meno. Ho pensato a File Manager per ritrovare immagini, animazioni e suoni mentre preparo una sessione, senza uscire da Foundry.
+Avete mai avuto decine o centinaia di immagini, video, GIF o tracce musicali, salvati con il nome e la descrizione corretti, ma praticamente introvabili tra le cartelle di Foundry?
+
+Avete mai desiderato accedere ai vostri file, visualizzare l’anteprima di un video o di una GIF, ascoltare una traccia audio e magari organizzare il tutto in categorie personalizzate, senza spostare o modificare i file originali?
+
+**Due Lumi File Manager nasce proprio per risolvere questi problemi!**
 
 ## Indice e ultime modifiche
 

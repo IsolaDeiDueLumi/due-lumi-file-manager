@@ -8,7 +8,11 @@ Test environment for the core features of this beta — Foundry VTT 14.371, loca
 
 **Developed and conceived by V. Isola dei due Lumi.**
 
-I can picture the little flame I want for a scene. Remembering the filename and where I put it is another matter. I designed File Manager to find images, animations and sounds while preparing a session inside Foundry.
+Have you ever had dozens or even hundreds of images, videos, GIFs or music tracks, all properly named and described, yet nearly impossible to find among your Foundry folders?
+
+Have you ever wanted to browse your files, preview a video or GIF, listen to an audio track and perhaps organise everything into custom categories without moving or modifying the original files?
+
+**Due Lumi File Manager was designed to solve exactly these problems!**
 
 ## Index and change history
 
