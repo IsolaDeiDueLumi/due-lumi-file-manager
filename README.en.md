@@ -2,6 +2,8 @@
 
 [Italiano](README.md) · Version 0.1.0-alpha.7 · Foundry VTT 14
 
+Tested locally and on a server with Foundry VTT 14.371. No specific game system or additional modules required.
+
 **Developed and conceived by V. Isola dei due Lumi.**
 
 I can picture the little flame I want for a scene. Remembering the filename and where I put it is another matter. I designed File Manager to find images, animations and sounds while preparing a session inside Foundry.
@@ -45,7 +47,7 @@ Use HTTPS or a local connection and trusted media you may share. Size and header
 ## Suggested checks on 14.371
 
 - Connect a player. Only the GM should see the button. Start a preview and close the window. Playback should stop without affecting the playlist or the player’s audio.
-- With Drag&Drop enabled, open and close File Manager. Use your usual Drag&Drop workflow in a test scene. Expect one action from the dedicated module. Clicking only previews. Dragging from the grid should create one tile without another upload. Check that the native picker still opens.
+- If you use other drag-and-drop tools, open and close File Manager and repeat your usual workflow in a test scene. Each drop should place only one item. Clicking only previews. Dragging from the grid should create one tile without another upload. Check that the native picker still opens.
 - Start a recursive search in a small folder and cancel. Expect a partial results notice. Hover over the status to see up to 20 skipped directories. Recursive scans start only on request.
 - Optionally copy a small image you own to a disposable folder. Check both the new filename and the unchanged original in the native picker. Reopen File Manager to check that read-only mode is restored.
 

@@ -5,6 +5,7 @@
   "version": "0.1.0-alpha.7",
   "compatibility": {
     "minimum": "14",
+    "verified": "14.371",
     "maximum": "14"
   },
   "authors": [

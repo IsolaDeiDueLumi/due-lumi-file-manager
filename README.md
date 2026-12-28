@@ -2,6 +2,8 @@
 
 [English](README.en.md) · Versione 0.1.0-alpha.7 · Foundry VTT 14
 
+Prova eseguita in locale e su server con Foundry VTT 14.371. Nessun sistema di gioco specifico o modulo aggiuntivo richiesto.
+
 **Sviluppato e ideato da V. Isola dei due Lumi.**
 
 Mi ricordo benissimo com’era fatta quella fiammella. Il nome del file e la cartella in cui l’ho messa, un po’ meno. Ho pensato a File Manager per ritrovare immagini, animazioni e suoni mentre preparo una sessione, senza uscire da Foundry.
@@ -45,7 +47,7 @@ Usa una connessione HTTPS o locale e solo file fidati che puoi condividere. Il c
 ## Prove consigliate su 14.371
 
 - Con un giocatore collegato verifica che solo il GM abbia il pulsante. Avvia un preascolto e chiudi la finestra. Il suono deve fermarsi senza toccare la playlist o l’audio del giocatore.
-- Con Drag&Drop attivo apri e chiudi File Manager. Usa la procedura abituale di Drag&Drop su una scena di prova. Atteso un solo intervento del modulo dedicato. Un clic apre solo l’anteprima. Trascina una risorsa dalla griglia per creare una sola tile, senza una seconda importazione. Controlla anche che il selettore file nativo si apra normalmente.
+- Se usi altre funzioni di trascinamento, apri e chiudi File Manager e ripeti la procedura abituale su una scena di prova. Verifica che ogni rilascio produca un solo inserimento. Un clic apre solo l’anteprima. Trascina una risorsa dalla griglia per creare una sola tile, senza una seconda importazione. Controlla anche che il selettore file nativo si apra normalmente.
 - Cerca in una cartella piccola e interrompi la ricerca. I risultati parziali devono essere segnalati. Passa il puntatore sullo stato per vedere fino a 20 cartelle saltate. Nessuna scansione ricorsiva automatica.
 - Facoltativo, in una cartella sacrificabile copia una piccola immagine tua. Verifica nel selettore nativo il nuovo nome e l’originale invariato. Riapri File Manager e verifica il ritorno alla sola lettura.
 
