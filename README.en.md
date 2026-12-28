@@ -1,8 +1,8 @@
 # Due Lumi · File Manager
 
-[Italiano](README.md) · Version 0.1.0-alpha.7 · Foundry VTT 14
+[Italiano](README.md) · Version 0.1.0-beta.1 · Foundry VTT 14
 
-Tested locally and on a server with Foundry VTT 14.371. No specific game system or additional modules required.
+Test environment for the core features of this beta — Foundry VTT 14.371, locally and on a server. No specific game system or additional modules required.
 
 **Developed and conceived by V. Isola dei due Lumi.**
 
@@ -40,7 +40,7 @@ The catalogue combines Data folders with modules known to the world. Foundry per
 
 Each window opens in read-only mode. Click **Read only** and confirm to enable writing. Create a personal folder under Data and open it to upload files. To duplicate media, select files, click **Copy files**, open the destination and choose **Copy here**. Copies pass through the browser and get a random suffix. Up to 20 files per operation and 64 MiB each, subject to server limits. If interrupted, check the destination before retrying. Completed uploads can remain.
 
-This alpha uses [Foundry V14 FilePicker](https://foundryvtt.com/api/v14/classes/foundry.applications.apps.FilePicker.html). It requires a full GM with browse permission and upload permission for writes. Only Data is supported. Hidden files, ambiguous paths and technical folders such as packs are excluded. Writes to modules, systems and worlds are blocked.
+This beta uses [Foundry V14 FilePicker](https://foundryvtt.com/api/v14/classes/foundry.applications.apps.FilePicker.html). It requires a full GM with browse permission and upload permission for writes. Only Data is supported. Hidden files, ambiguous paths and technical folders such as packs are excluded. Writes to modules, systems and worlds are blocked.
 
 Use HTTPS or a local connection and trusted media you may share. Size and header checks cannot guarantee file integrity. The module’s safeguards apply to its own interface. Server permissions remain authoritative and anyone who knows a file URL may be able to access it. Audio previews play locally in the GM’s browser. Check your output when sharing audio.
 

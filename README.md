@@ -1,8 +1,8 @@
 # Due Lumi · File Manager
 
-[English](README.en.md) · Versione 0.1.0-alpha.7 · Foundry VTT 14
+[English](README.en.md) · Versione 0.1.0-beta.1 · Foundry VTT 14
 
-Prova eseguita in locale e su server con Foundry VTT 14.371. Nessun sistema di gioco specifico o modulo aggiuntivo richiesto.
+Ambiente di test per le funzioni di base di questa beta — Foundry VTT 14.371 in locale e su server. Nessun sistema di gioco specifico o modulo aggiuntivo richiesto.
 
 **Sviluppato e ideato da V. Isola dei due Lumi.**
 
@@ -40,7 +40,7 @@ Il catalogo integra l’elenco di Data con i moduli riconosciuti nel mondo. Per 
 
 La finestra si apre in sola lettura. Per scrivere, fai clic su **Sola lettura** e conferma. Da Data puoi creare una cartella personale. Aprila per caricare file. Per duplicare risorse selezionale, scegli **Copia media**, apri la destinazione e scegli **Copia qui**. Le copie passano dal browser e ricevono un suffisso casuale. Massimo 20 file per operazione e 64 MiB ciascuno, salvo limiti inferiori del server. In caso di interruzione controlla la destinazione prima di riprovare. Le copie già inviate possono restare sul server.
 
-Questa alpha usa il [FilePicker di Foundry V14](https://foundryvtt.com/api/v14/classes/foundry.applications.apps.FilePicker.html). Richiede il ruolo GM completo e i permessi di esplorazione e, per scrivere, caricamento. Usa solo la sorgente Data. Esclude percorsi ambigui, file nascosti e cartelle tecniche come packs. Blocca la scrittura in modules, systems e worlds.
+Questa beta usa il [FilePicker di Foundry V14](https://foundryvtt.com/api/v14/classes/foundry.applications.apps.FilePicker.html). Richiede il ruolo GM completo e i permessi di esplorazione e, per scrivere, caricamento. Usa solo la sorgente Data. Esclude percorsi ambigui, file nascosti e cartelle tecniche come packs. Blocca la scrittura in modules, systems e worlds.
 
 Usa una connessione HTTPS o locale e solo file fidati che puoi condividere. Il controllo iniziale di formato e dimensioni non garantisce l’integrità dei contenuti. Le protezioni del modulo valgono nella sua interfaccia. I permessi effettivi dipendono dal server e chi conosce un indirizzo potrebbe vedere il file. Le anteprime suonano nel browser del GM. Attenzione se condividi l’audio.
 

@@ -2,7 +2,7 @@
   "id": "due-lumi-file-manager",
   "title": "Due Lumi – File Manager",
   "description": "Libreria multimediale per GM · Media library for GMs. IT / EN. Foundry V14.",
-  "version": "0.1.0-alpha.7",
+  "version": "0.1.0-beta.1",
   "compatibility": {"minimum":"14","verified":"14.371","maximum":"14"},
   "authors": [{"name":"V. Isola dei due Lumi","url":"https://www.youtube.com/@IsolaDeiDueLumi"}],
   "esmodules": ["scripts/main.js"],
